@@ -1,0 +1,3203 @@
+{
+  "headline": "Fed cuts haven't reliably lifted tech. Gold rose after 78% of them.",
+  "generated": "2026-12-29",
+  "data_through": "2026-12-29",
+  "sources": {
+    "prices": "Yahoo Finance (adjusted close)",
+    "yields": "Yahoo ^TNX",
+    "decisions": "data/fed_rate_changes.csv",
+    "stablecoins": "DefiLlama, total USD-pegged supply"
+  },
+  "window": [-5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "events": [
+    {
+      "announced": "2015-12-16",
+      "day0": "2015-12-16",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2016-12-14",
+      "day0": "2016-12-14",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2017-03-15",
+      "day0": "2017-03-15",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2017-06-14",
+      "day0": "2017-06-14",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2017-12-13",
+      "day0": "2017-12-13",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2018-03-21",
+      "day0": "2018-03-21",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2018-06-13",
+      "day0": "2018-06-13",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2018-09-26",
+      "day0": "2018-09-26",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2018-12-19",
+      "day0": "2018-12-19",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2019-07-31",
+      "day0": "2019-07-31",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2019-09-18",
+      "day0": "2019-09-18",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2019-10-30",
+      "day0": "2019-10-30",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2020-03-03",
+      "day0": "2020-03-03",
+      "change_bp": -50,
+      "type": "Cuts",
+      "emergency": true
+    },
+    {
+      "announced": "2020-03-15",
+      "day0": "2020-03-16",
+      "change_bp": -100,
+      "type": "Cuts",
+      "emergency": true
+    },
+    {
+      "announced": "2022-03-16",
+      "day0": "2022-03-16",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-05-04",
+      "day0": "2022-05-04",
+      "change_bp": 50,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-06-15",
+      "day0": "2022-06-15",
+      "change_bp": 75,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-07-27",
+      "day0": "2022-07-27",
+      "change_bp": 75,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-09-21",
+      "day0": "2022-09-21",
+      "change_bp": 75,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-11-02",
+      "day0": "2022-11-02",
+      "change_bp": 75,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2022-12-14",
+      "day0": "2022-12-14",
+      "change_bp": 50,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2023-02-01",
+      "day0": "2023-02-01",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2023-03-22",
+      "day0": "2023-03-22",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2023-05-03",
+      "day0": "2023-05-03",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2023-07-26",
+      "day0": "2023-07-26",
+      "change_bp": 25,
+      "type": "Hikes",
+      "emergency": false
+    },
+    {
+      "announced": "2024-09-18",
+      "day0": "2024-09-18",
+      "change_bp": -50,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2024-11-07",
+      "day0": "2024-11-07",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2024-12-18",
+      "day0": "2024-12-18",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2025-09-17",
+      "day0": "2025-09-17",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2025-10-29",
+      "day0": "2025-10-29",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    },
+    {
+      "announced": "2025-12-10",
+      "day0": "2025-12-10",
+      "change_bp": -25,
+      "type": "Cuts",
+      "emergency": false
+    }
+  ],
+  "counts": {
+    "all": {
+      "Cuts": 11,
+      "Hikes": 20
+    },
+    "scheduled": {
+      "Cuts": 9,
+      "Hikes": 20
+    }
+  },
+  "all": {
+    "avg_paths": [
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -4,
+        "v": 0.264
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -3,
+        "v": -0.5192
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -2,
+        "v": -0.9719
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -1,
+        "v": -0.6127
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 0,
+        "v": -0.303
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 1,
+        "v": -0.9333
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 2,
+        "v": -1.036
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 3,
+        "v": -0.9612
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 4,
+        "v": -0.7555
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 5,
+        "v": -0.6529
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 6,
+        "v": -0.3465
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 7,
+        "v": -0.3647
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 8,
+        "v": -0.3772
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 9,
+        "v": -0.266
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 10,
+        "v": -0.4703
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -4,
+        "v": 0.283
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -3,
+        "v": -0.2258
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -2,
+        "v": -0.4689
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -1,
+        "v": -0.2517
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 0,
+        "v": -0.1528
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 1,
+        "v": -0.8268
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 2,
+        "v": -0.9326
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 3,
+        "v": -0.9115
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 4,
+        "v": -0.7757
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 5,
+        "v": -0.6734
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 6,
+        "v": -0.4238
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 7,
+        "v": -0.3343
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 8,
+        "v": -0.1667
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 9,
+        "v": -0.1242
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 10,
+        "v": -0.2126
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -4,
+        "v": 0.5055
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -3,
+        "v": -0.0949
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -2,
+        "v": -0.2455
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -1,
+        "v": -0.1141
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 0,
+        "v": -0.3524
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 1,
+        "v": -1.619
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 2,
+        "v": -1.5442
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 3,
+        "v": -1.4586
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 4,
+        "v": -1.661
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 5,
+        "v": -1.7338
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 6,
+        "v": -1.4286
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 7,
+        "v": -1.4107
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 8,
+        "v": -1.1315
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 9,
+        "v": -0.9952
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 10,
+        "v": -0.9649
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -4,
+        "v": -0.2282
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -3,
+        "v": -0.1854
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -2,
+        "v": -0.6518
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -1,
+        "v": -0.6898
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 0,
+        "v": -0.1641
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 1,
+        "v": -0.3928
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 2,
+        "v": -0.4478
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 3,
+        "v": -0.4302
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 4,
+        "v": -0.3046
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 5,
+        "v": -0.2407
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 6,
+        "v": -0.0849
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 7,
+        "v": -0.043
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 8,
+        "v": 0.0714
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 9,
+        "v": 0.1503
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 10,
+        "v": 0.0689
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -4,
+        "v": 1.3201
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -3,
+        "v": 1.1423
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -2,
+        "v": -0.2116
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -1,
+        "v": 0.4664
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 0,
+        "v": 0.3806
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 1,
+        "v": 0.4813
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 2,
+        "v": 0.301
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 3,
+        "v": -1.1853
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 4,
+        "v": -1.7717
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 5,
+        "v": -3.0924
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 6,
+        "v": -2.9539
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 7,
+        "v": -4.763
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 8,
+        "v": -2.7972
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 9,
+        "v": -2.799
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 10,
+        "v": -2.9228
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -4,
+        "v": -0.0384
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -3,
+        "v": 1.4604
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -2,
+        "v": 2.5312
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -1,
+        "v": 2.8022
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 0,
+        "v": 2.7519
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 1,
+        "v": 3.2995
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 2,
+        "v": 3.8419
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 3,
+        "v": 3.9528
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 4,
+        "v": 4.2915
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 5,
+        "v": 4.1794
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 6,
+        "v": 6.2524
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 7,
+        "v": 6.5828
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 8,
+        "v": 7.255
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 9,
+        "v": 7.278
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 10,
+        "v": 7.6184
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -4,
+        "v": 2.635
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -3,
+        "v": 1.89
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -2,
+        "v": 7.1
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -1,
+        "v": 7.635
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 0,
+        "v": 3.985
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 1,
+        "v": 4.87
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 2,
+        "v": 5.175
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 3,
+        "v": 9.12
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 4,
+        "v": 10.24
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 5,
+        "v": 8.045
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 6,
+        "v": 6.265
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 7,
+        "v": 8.7
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 8,
+        "v": 8.22
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 9,
+        "v": 6.52
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 10,
+        "v": 5.575
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -4,
+        "v": 0.8006
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -3,
+        "v": 0.3179
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -2,
+        "v": -0.0637
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -1,
+        "v": 1.3133
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 0,
+        "v": -0.3056
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 1,
+        "v": 0.7523
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 2,
+        "v": 0.0577
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 3,
+        "v": -0.1396
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 4,
+        "v": -1.1561
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 5,
+        "v": -0.7828
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 6,
+        "v": -0.717
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 7,
+        "v": -1.6748
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 8,
+        "v": -0.3133
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 9,
+        "v": -1.5653
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 10,
+        "v": -0.8634
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -4,
+        "v": 0.6441
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -3,
+        "v": -0.0216
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -2,
+        "v": -0.6288
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -1,
+        "v": 0.6452
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 0,
+        "v": -0.8252
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 1,
+        "v": 0.0247
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 2,
+        "v": -0.651
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 3,
+        "v": -0.9153
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 4,
+        "v": -1.9509
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 5,
+        "v": -1.8513
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 6,
+        "v": -1.6559
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 7,
+        "v": -2.3178
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 8,
+        "v": -1.0388
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 9,
+        "v": -2.1128
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 10,
+        "v": -1.6436
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -4,
+        "v": 0.2559
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -3,
+        "v": -0.2474
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -2,
+        "v": -1.0588
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -1,
+        "v": 1.1162
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 0,
+        "v": -0.9861
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 1,
+        "v": -0.339
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 2,
+        "v": -1.4785
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 3,
+        "v": -1.5463
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 4,
+        "v": -3.3767
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 5,
+        "v": -3.6661
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 6,
+        "v": -3.2748
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 7,
+        "v": -3.5935
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 8,
+        "v": -2.3977
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 9,
+        "v": -4.1608
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 10,
+        "v": -4.0593
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -4,
+        "v": -0.1152
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -3,
+        "v": -0.2166
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -2,
+        "v": -0.9884
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -1,
+        "v": -1.5366
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 0,
+        "v": -1.6453
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 1,
+        "v": -0.8456
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 2,
+        "v": -0.6314
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 3,
+        "v": -0.5418
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 4,
+        "v": -0.4831
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 5,
+        "v": -0.196
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 6,
+        "v": 0.0695
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 7,
+        "v": -0.3761
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 8,
+        "v": 0.0676
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 9,
+        "v": 0.4415
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 10,
+        "v": 0.9279
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -4,
+        "v": -0.1313
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -3,
+        "v": 1.3244
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -2,
+        "v": -1.2744
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -1,
+        "v": 1.2265
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 0,
+        "v": 0.0119
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 1,
+        "v": 0.5786
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 2,
+        "v": 2.4265
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 3,
+        "v": 3.3209
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 4,
+        "v": 1.2987
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 5,
+        "v": 1.127
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 6,
+        "v": 1.1194
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 7,
+        "v": -1.9642
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 8,
+        "v": -1.2644
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 9,
+        "v": -2.63
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 10,
+        "v": -2.3274
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -4,
+        "v": 0.4577
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -3,
+        "v": 1.933
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -2,
+        "v": 2.1748
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -1,
+        "v": 2.299
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 0,
+        "v": 3.5252
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 1,
+        "v": 3.6349
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 2,
+        "v": 3.7285
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 3,
+        "v": 3.7212
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 4,
+        "v": 4.1258
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 5,
+        "v": 4.4317
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 6,
+        "v": 4.6777
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 7,
+        "v": 4.7197
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 8,
+        "v": 4.7987
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 9,
+        "v": 4.9394
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 10,
+        "v": 5.185
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -4,
+        "v": 4.9364
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -3,
+        "v": 7.6182
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -2,
+        "v": 5.5818
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -1,
+        "v": 7.0364
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 0,
+        "v": 4.9091
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 1,
+        "v": 6.1909
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 2,
+        "v": 8.2091
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 3,
+        "v": 5.7636
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 4,
+        "v": 1.7455
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 5,
+        "v": 3.2182
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 6,
+        "v": 5.1
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 7,
+        "v": 5.1545
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 8,
+        "v": 5.2
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 9,
+        "v": 2.2727
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 10,
+        "v": 1.9364
+      }
+    ],
+    "kpis": [
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "v": -0.0194,
+        "up_share": 0.6,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "v": -2.105,
+        "up_share": 0.3636,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "v": -0.4195,
+        "up_share": 0.45,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "v": -2.5335,
+        "up_share": 0.3636,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "v": -1.6213,
+        "up_share": 0.25,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "v": -4.8033,
+        "up_share": 0.3636,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "v": 0.4504,
+        "up_share": 0.6,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "v": 1.3473,
+        "up_share": 0.8182,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "v": -3.4057,
+        "up_share": 0.35,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "v": 0.2883,
+        "up_share": 0.3636,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "v": 0.8674,
+        "up_share": 0.3125,
+        "n": 16
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "v": 2.0792,
+        "up_share": 0.8182,
+        "n": 11
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "v": 0.41,
+        "up_share": 0.45,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "v": -3.8182,
+        "up_share": 0.3636,
+        "n": 11
+      }
+    ]
+  },
+  "scheduled": {
+    "avg_paths": [
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -4,
+        "v": 0.264
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -3,
+        "v": -0.5192
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -2,
+        "v": -0.9719
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": -1,
+        "v": -0.6127
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 0,
+        "v": -0.303
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 1,
+        "v": -0.9333
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 2,
+        "v": -1.036
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 3,
+        "v": -0.9612
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 4,
+        "v": -0.7555
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 5,
+        "v": -0.6529
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 6,
+        "v": -0.3465
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 7,
+        "v": -0.3647
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 8,
+        "v": -0.3772
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 9,
+        "v": -0.266
+      },
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "t": 10,
+        "v": -0.4703
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -4,
+        "v": 0.283
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -3,
+        "v": -0.2258
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -2,
+        "v": -0.4689
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": -1,
+        "v": -0.2517
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 0,
+        "v": -0.1528
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 1,
+        "v": -0.8268
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 2,
+        "v": -0.9326
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 3,
+        "v": -0.9115
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 4,
+        "v": -0.7757
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 5,
+        "v": -0.6734
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 6,
+        "v": -0.4238
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 7,
+        "v": -0.3343
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 8,
+        "v": -0.1667
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 9,
+        "v": -0.1242
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "t": 10,
+        "v": -0.2126
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -4,
+        "v": 0.5055
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -3,
+        "v": -0.0949
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -2,
+        "v": -0.2455
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": -1,
+        "v": -0.1141
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 0,
+        "v": -0.3524
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 1,
+        "v": -1.619
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 2,
+        "v": -1.5442
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 3,
+        "v": -1.4586
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 4,
+        "v": -1.661
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 5,
+        "v": -1.7338
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 6,
+        "v": -1.4286
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 7,
+        "v": -1.4107
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 8,
+        "v": -1.1315
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 9,
+        "v": -0.9952
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "t": 10,
+        "v": -0.9649
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -4,
+        "v": -0.2282
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -3,
+        "v": -0.1854
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -2,
+        "v": -0.6518
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": -1,
+        "v": -0.6898
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 0,
+        "v": -0.1641
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 1,
+        "v": -0.3928
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 2,
+        "v": -0.4478
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 3,
+        "v": -0.4302
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 4,
+        "v": -0.3046
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 5,
+        "v": -0.2407
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 6,
+        "v": -0.0849
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 7,
+        "v": -0.043
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 8,
+        "v": 0.0714
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 9,
+        "v": 0.1503
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "t": 10,
+        "v": 0.0689
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -4,
+        "v": 1.3201
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -3,
+        "v": 1.1423
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -2,
+        "v": -0.2116
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": -1,
+        "v": 0.4664
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 0,
+        "v": 0.3806
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 1,
+        "v": 0.4813
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 2,
+        "v": 0.301
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 3,
+        "v": -1.1853
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 4,
+        "v": -1.7717
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 5,
+        "v": -3.0924
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 6,
+        "v": -2.9539
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 7,
+        "v": -4.763
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 8,
+        "v": -2.7972
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 9,
+        "v": -2.799
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "t": 10,
+        "v": -2.9228
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -4,
+        "v": -0.0384
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -3,
+        "v": 1.4604
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -2,
+        "v": 2.5312
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": -1,
+        "v": 2.8022
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 0,
+        "v": 2.7519
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 1,
+        "v": 3.2995
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 2,
+        "v": 3.8419
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 3,
+        "v": 3.9528
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 4,
+        "v": 4.2915
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 5,
+        "v": 4.1794
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 6,
+        "v": 6.2524
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 7,
+        "v": 6.5828
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 8,
+        "v": 7.255
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 9,
+        "v": 7.278
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "t": 10,
+        "v": 7.6184
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -4,
+        "v": 2.635
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -3,
+        "v": 1.89
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -2,
+        "v": 7.1
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": -1,
+        "v": 7.635
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 0,
+        "v": 3.985
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 1,
+        "v": 4.87
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 2,
+        "v": 5.175
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 3,
+        "v": 9.12
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 4,
+        "v": 10.24
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 5,
+        "v": 8.045
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 6,
+        "v": 6.265
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 7,
+        "v": 8.7
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 8,
+        "v": 8.22
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 9,
+        "v": 6.52
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "t": 10,
+        "v": 5.575
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -4,
+        "v": 0.3163
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -3,
+        "v": 0.7958
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -2,
+        "v": 1.3486
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": -1,
+        "v": 1.6215
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 0,
+        "v": 1.3235
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 1,
+        "v": 1.4285
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 2,
+        "v": 1.2396
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 3,
+        "v": 1.1218
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 4,
+        "v": 1.0244
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 5,
+        "v": 0.9298
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 6,
+        "v": 0.7096
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 7,
+        "v": 0.5406
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 8,
+        "v": 0.8776
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 9,
+        "v": 0.9157
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "t": 10,
+        "v": 0.7234
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -4,
+        "v": 0.2532
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -3,
+        "v": 0.5064
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -2,
+        "v": 0.8723
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": -1,
+        "v": 1.1141
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 0,
+        "v": 0.8254
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 1,
+        "v": 0.891
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 2,
+        "v": 0.9534
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 3,
+        "v": 0.7873
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 4,
+        "v": 0.7672
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 5,
+        "v": 0.623
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 6,
+        "v": 0.5383
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 7,
+        "v": 0.5138
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 8,
+        "v": 0.7359
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 9,
+        "v": 0.7877
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "t": 10,
+        "v": 0.5655
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -4,
+        "v": -0.2388
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -3,
+        "v": 0.3889
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -2,
+        "v": 0.6664
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": -1,
+        "v": 1.708
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 0,
+        "v": 0.9995
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 1,
+        "v": 1.0301
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 2,
+        "v": 1.2862
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 3,
+        "v": 1.0086
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 4,
+        "v": 0.825
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 5,
+        "v": 0.6973
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 6,
+        "v": 0.7853
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 7,
+        "v": 0.9317
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 8,
+        "v": 0.7011
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 9,
+        "v": -0.0089
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "t": 10,
+        "v": -0.3169
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -4,
+        "v": 0.0451
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -3,
+        "v": -0.0423
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -2,
+        "v": -0.146
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": -1,
+        "v": -0.5579
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 0,
+        "v": -0.9152
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 1,
+        "v": -0.0925
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 2,
+        "v": 0.1293
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 3,
+        "v": 0.4218
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 4,
+        "v": 0.3289
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 5,
+        "v": 0.4853
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 6,
+        "v": 0.3497
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 7,
+        "v": 0.398
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 8,
+        "v": 1.1306
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 9,
+        "v": 1.7762
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "t": 10,
+        "v": 2.1843
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -4,
+        "v": 0.479
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -3,
+        "v": 2.2986
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -2,
+        "v": 3.3791
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": -1,
+        "v": 5.3698
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 0,
+        "v": 4.7528
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 1,
+        "v": 5.188
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 2,
+        "v": 7.0439
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 3,
+        "v": 6.7489
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 4,
+        "v": 5.6927
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 5,
+        "v": 5.1944
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 6,
+        "v": 4.7364
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 7,
+        "v": 4.5405
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 8,
+        "v": 4.6411
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 9,
+        "v": 3.9711
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "t": 10,
+        "v": 4.1458
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -4,
+        "v": 0.4891
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -3,
+        "v": 2.3011
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -2,
+        "v": 2.4893
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": -1,
+        "v": 2.6009
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 0,
+        "v": 3.9018
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 1,
+        "v": 3.9694
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 2,
+        "v": 4.0515
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 3,
+        "v": 4.2187
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 4,
+        "v": 4.5713
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 5,
+        "v": 4.8281
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 6,
+        "v": 5.0859
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 7,
+        "v": 5.0387
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 8,
+        "v": 5.0299
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 9,
+        "v": 5.038
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "t": 10,
+        "v": 5.3104
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -5,
+        "v": 0
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -4,
+        "v": 3.4889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -3,
+        "v": 6.0889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -2,
+        "v": 5.1889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": -1,
+        "v": 6.2667
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 0,
+        "v": 7.0111
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 1,
+        "v": 5.7889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 2,
+        "v": 6
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 3,
+        "v": 7.0889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 4,
+        "v": 6.4889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 5,
+        "v": 7.4556
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 6,
+        "v": 8.3778
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 7,
+        "v": 7.6556
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 8,
+        "v": 7.1
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 9,
+        "v": 6.6889
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "t": 10,
+        "v": 4.1667
+      }
+    ],
+    "kpis": [
+      {
+        "type": "Hikes",
+        "asset": "QQQ",
+        "v": -0.0194,
+        "up_share": 0.6,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "QQQ",
+        "v": -0.6978,
+        "up_share": 0.4444,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "SPY",
+        "v": -0.4195,
+        "up_share": 0.45,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "SPY",
+        "v": -0.4945,
+        "up_share": 0.4444,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "KBE",
+        "v": -1.6213,
+        "up_share": 0.25,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "KBE",
+        "v": -0.9798,
+        "up_share": 0.4444,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "GLD",
+        "v": 0.4504,
+        "up_share": 0.6,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "GLD",
+        "v": 1.0193,
+        "up_share": 0.7778,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "BTC",
+        "v": -3.4057,
+        "up_share": 0.35,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "BTC",
+        "v": -0.1479,
+        "up_share": 0.3333,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "STABLE",
+        "v": 0.8674,
+        "up_share": 0.3125,
+        "n": 16
+      },
+      {
+        "type": "Cuts",
+        "asset": "STABLE",
+        "v": 2.1676,
+        "up_share": 0.7778,
+        "n": 9
+      },
+      {
+        "type": "Hikes",
+        "asset": "Y10",
+        "v": 0.41,
+        "up_share": 0.45,
+        "n": 20
+      },
+      {
+        "type": "Cuts",
+        "asset": "Y10",
+        "v": 1.1889,
+        "up_share": 0.4444,
+        "n": 9
+      }
+    ]
+  },
+  "corr": {
+    "QQQ": [
+      {
+        "asset": "SPY",
+        "recent": 0.9604,
+        "three_year": 0.9488
+      },
+      {
+        "asset": "KBE",
+        "recent": 0.388,
+        "three_year": 0.4369
+      },
+      {
+        "asset": "BTC",
+        "recent": 0.4574,
+        "three_year": 0.3877
+      },
+      {
+        "asset": "STABLE",
+        "recent": 0.0118,
+        "three_year": 0.0173
+      },
+      {
+        "asset": "GLD",
+        "recent": 0.4718,
+        "three_year": 0.2374
+      },
+      {
+        "asset": "Y10",
+        "recent": 0.49,
+        "three_year": 0.0786
+      }
+    ],
+    "SPY": [
+      {
+        "asset": "QQQ",
+        "recent": 0.9604,
+        "three_year": 0.9488
+      },
+      {
+        "asset": "KBE",
+        "recent": 0.565,
+        "three_year": 0.589
+      },
+      {
+        "asset": "BTC",
+        "recent": 0.5082,
+        "three_year": 0.3977
+      },
+      {
+        "asset": "STABLE",
+        "recent": -0.0058,
+        "three_year": 0.0292
+      },
+      {
+        "asset": "GLD",
+        "recent": 0.5011,
+        "three_year": 0.2284
+      },
+      {
+        "asset": "Y10",
+        "recent": 0.4189,
+        "three_year": 0.0366
+      }
+    ]
+  }
+}

@@ -1,0 +1,467 @@
+[
+  {
+    "announced": "2015-12-16",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.573,
+      "SPY": 1.081,
+      "KBE": -0.186,
+      "GLD": 0.778,
+      "BTC": -4.926,
+      "STABLE": null,
+      "Y10": -0.4
+    }
+  },
+  {
+    "announced": "2016-12-14",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.296,
+      "SPY": -0.289,
+      "KBE": 1.415,
+      "GLD": -2.354,
+      "BTC": 6.883,
+      "STABLE": null,
+      "Y10": 6.5
+    }
+  },
+  {
+    "announced": "2017-03-15",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -0.25,
+      "SPY": -0.676,
+      "KBE": -6.987,
+      "GLD": 4.127,
+      "BTC": -15.392,
+      "STABLE": null,
+      "Y10": -19.9
+    }
+  },
+  {
+    "announced": "2017-06-14",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.544,
+      "SPY": -0.17,
+      "KBE": -3.335,
+      "GLD": -1.627,
+      "BTC": -1.028,
+      "STABLE": null,
+      "Y10": -5.2
+    }
+  },
+  {
+    "announced": "2017-12-13",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 1.393,
+      "SPY": 0.605,
+      "KBE": 0.226,
+      "GLD": 1.684,
+      "BTC": -4.541,
+      "STABLE": 0,
+      "Y10": 9.4
+    }
+  },
+  {
+    "announced": "2018-03-21",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -6.203,
+      "SPY": -4.104,
+      "KBE": -5.443,
+      "GLD": 1.142,
+      "BTC": -10.759,
+      "STABLE": 0,
+      "Y10": -10.4
+    }
+  },
+  {
+    "announced": "2018-06-13",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 1.023,
+      "SPY": -0.613,
+      "KBE": -0.417,
+      "GLD": -2.084,
+      "BTC": 2.95,
+      "STABLE": 0,
+      "Y10": -2.9
+    }
+  },
+  {
+    "announced": "2018-09-26",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.983,
+      "SPY": 0.334,
+      "KBE": -1.846,
+      "GLD": -0.202,
+      "BTC": 0.871,
+      "STABLE": 18.392,
+      "Y10": 5.9
+    }
+  },
+  {
+    "announced": "2018-12-19",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -3.113,
+      "SPY": -2.18,
+      "KBE": -2.049,
+      "GLD": 2.048,
+      "BTC": -1.115,
+      "STABLE": 4.538,
+      "Y10": -8.2
+    }
+  },
+  {
+    "announced": "2019-07-31",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": -4.918,
+      "SPY": -4.24,
+      "KBE": -8.383,
+      "GLD": 4.475,
+      "BTC": 24.299,
+      "STABLE": 3.789,
+      "Y10": -37.7
+    }
+  },
+  {
+    "announced": "2019-09-18",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": -1.109,
+      "SPY": -0.64,
+      "KBE": 0.011,
+      "GLD": 0.162,
+      "BTC": -17.13,
+      "STABLE": -0.439,
+      "Y10": -8
+    }
+  },
+  {
+    "announced": "2019-10-30",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": 1.898,
+      "SPY": 1.283,
+      "KBE": 1.859,
+      "GLD": 0.143,
+      "BTC": -0.709,
+      "STABLE": 9.875,
+      "Y10": -2.1
+    }
+  },
+  {
+    "announced": "2020-03-03",
+    "change_bp": -50,
+    "type": "Cuts",
+    "emergency": true,
+    "after5": {
+      "QQQ": -5.688,
+      "SPY": -6.687,
+      "KBE": -18.557,
+      "GLD": 3.539,
+      "BTC": -10.823,
+      "STABLE": 0.339,
+      "Y10": -34
+    }
+  },
+  {
+    "announced": "2020-03-15",
+    "change_bp": -100,
+    "type": "Cuts",
+    "emergency": true,
+    "after5": {
+      "QQQ": -11.187,
+      "SPY": -16.731,
+      "KBE": -25.461,
+      "GLD": 2.108,
+      "BTC": 15.324,
+      "STABLE": 3.024,
+      "Y10": -18.7
+    }
+  },
+  {
+    "announced": "2022-03-16",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 7.349,
+      "SPY": 4.46,
+      "KBE": -0.134,
+      "GLD": 1.632,
+      "BTC": 9.035,
+      "STABLE": 0.909,
+      "Y10": 16.1
+    }
+  },
+  {
+    "announced": "2022-05-04",
+    "change_bp": 50,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -8.462,
+      "SPY": -5.675,
+      "KBE": -6.186,
+      "GLD": -0.73,
+      "BTC": -23.348,
+      "STABLE": -5.66,
+      "Y10": -3.9
+    }
+  },
+  {
+    "announced": "2022-06-15",
+    "change_bp": 75,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 3.439,
+      "SPY": 1.558,
+      "KBE": -1.179,
+      "GLD": 1.003,
+      "BTC": -5.048,
+      "STABLE": -2.219,
+      "Y10": -41.5
+    }
+  },
+  {
+    "announced": "2022-07-27",
+    "change_bp": 75,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 9.689,
+      "SPY": 6.027,
+      "KBE": 4.086,
+      "GLD": 2.756,
+      "BTC": 7.565,
+      "STABLE": 0.078,
+      "Y10": -3.9
+    }
+  },
+  {
+    "announced": "2022-09-21",
+    "change_bp": 75,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -3.044,
+      "SPY": -3.53,
+      "KBE": -5.746,
+      "GLD": -0.245,
+      "BTC": 2.837,
+      "STABLE": -0.841,
+      "Y10": 13.4
+    }
+  },
+  {
+    "announced": "2022-11-02",
+    "change_bp": 75,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -4.286,
+      "SPY": -2.702,
+      "KBE": -2.16,
+      "GLD": 3.382,
+      "BTC": -22.477,
+      "STABLE": 1.295,
+      "Y10": 9.9
+    }
+  },
+  {
+    "announced": "2022-12-14",
+    "change_bp": 50,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -5.039,
+      "SPY": -3.475,
+      "KBE": -1.715,
+      "GLD": 0.172,
+      "BTC": -5.42,
+      "STABLE": -1.041,
+      "Y10": 18.3
+    }
+  },
+  {
+    "announced": "2023-02-01",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 3.309,
+      "SPY": 1.026,
+      "KBE": 2.625,
+      "GLD": -2.787,
+      "BTC": -0.864,
+      "STABLE": -0.133,
+      "Y10": 12.4
+    }
+  },
+  {
+    "announced": "2023-03-22",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.767,
+      "SPY": 0.612,
+      "KBE": -2.001,
+      "GLD": 1.198,
+      "BTC": 0.613,
+      "STABLE": -1.031,
+      "Y10": -4
+    }
+  },
+  {
+    "announced": "2023-05-03",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": 1.803,
+      "SPY": 0.489,
+      "KBE": -3.269,
+      "GLD": 0.656,
+      "BTC": -3.692,
+      "STABLE": -0.035,
+      "Y10": 0
+    }
+  },
+  {
+    "announced": "2023-07-26",
+    "change_bp": 25,
+    "type": "Hikes",
+    "emergency": false,
+    "after5": {
+      "QQQ": -1.159,
+      "SPY": -1.166,
+      "KBE": 1.874,
+      "GLD": -1.54,
+      "BTC": -0.258,
+      "STABLE": -0.372,
+      "Y10": 16.6
+    }
+  },
+  {
+    "announced": "2024-09-18",
+    "change_bp": -50,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": 2.748,
+      "SPY": 1.548,
+      "KBE": -1.742,
+      "GLD": 3.535,
+      "BTC": 4.7,
+      "STABLE": 0.699,
+      "Y10": 13.9
+    }
+  },
+  {
+    "announced": "2024-11-07",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.615,
+      "SPY": 0.391,
+      "KBE": -2.092,
+      "GLD": -3.537,
+      "BTC": 15.351,
+      "STABLE": 3.689,
+      "Y10": -0.8
+    }
+  },
+  {
+    "announced": "2024-12-18",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": -0.998,
+      "SPY": -0.153,
+      "KBE": -2.47,
+      "GLD": -0.357,
+      "BTC": -9.747,
+      "STABLE": 0.588,
+      "Y10": 19.4
+    }
+  },
+  {
+    "announced": "2025-09-17",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": 0.949,
+      "SPY": 0.444,
+      "KBE": 0.877,
+      "GLD": 1.098,
+      "BTC": -3.008,
+      "STABLE": 1.783,
+      "Y10": 12.1
+    }
+  },
+  {
+    "announced": "2025-10-29",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": -1.523,
+      "SPY": -1.38,
+      "KBE": -0.539,
+      "GLD": 0.585,
+      "BTC": -8.025,
+      "STABLE": -0.742,
+      "Y10": 17.4
+    }
+  },
+  {
+    "announced": "2025-12-10",
+    "change_bp": -25,
+    "type": "Cuts",
+    "emergency": false,
+    "after5": {
+      "QQQ": -3.942,
+      "SPY": -1.704,
+      "KBE": 3.66,
+      "GLD": 3.069,
+      "BTC": -7.064,
+      "STABLE": 0.266,
+      "Y10": -3.5
+    }
+  }
+]

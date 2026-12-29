@@ -1,0 +1,9 @@
+# Downloaded raw data is not committed: run Rscript run.R to refresh it
+data/prices.csv
+data/stablecoins.csv
+data/fred.csv
+data/downloaded_at.txt
+output/event_paths.csv
+.Rhistory
+.RData
+.DS_Store
